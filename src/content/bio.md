@@ -1,5 +1,18 @@
-Hello! I’m Vishnu, a PhD researcher in Computer Engineering at [Texas A&M University](https://www.tamu.edu/index.html), advised by [Dr. Jean-Francois Chamberland](https://chmbrlnd.github.io/) and [Dr. Krishna Narayanan](http://krishnanarayanan.wikidot.com/). I am currently designing and improving multi-agent collaboration frameworks through parametric and non-parametric learning. My previous research has focused on advancing the capabilities of generative models, including multi-hop search in deep retrieval agents through harness design (at Qualcomm AI Research), reasoning in diffusion LLMs through reinforcement learning, Bayesian posterior sampling in diffusion-based inverse problems through inference-time search, and in-context estimation with transformers through in-context learning.
+Hello! I’m Vishnu, a Ph.D. researcher in Computer Engineering at [Texas A&M University](https://www.tamu.edu/index.html), with deep expertise in **large-scale reinforcement learning and diffusion-based generative models**. My research focuses on developing mathematically principled and computationally efficient algorithms for LLM post-training, reasoning, autonomous agents, and inference-time optimization.
 
-I combine theory-driven perspectives with hands-on work using frameworks such as PyTorch, Hugging Face (Transformers/Diffusers), TRL, Accelerate, DeepSpeed, and PEFT/LoRA. My background includes strong foundations in information theory, [high dimensional statistics](../../_technical_content/Solutions_to_HDS_Martin_Wainwright.pdf), and RL, supported by a deep interest in mathematics and principled model development. Before joining my PhD, I earned an MTech in Signal Processing from the [Indian Institute of Science](https://iisc.ac.in/), Bengaluru, where I worked on probabilistic methods with [Dr. Parimal Parag](https://ece.iisc.ac.in/~parimal/). Across my projects, I’m driven by theory-guided insights that lead to practical, reliable, and scalable AI systems.
+I am currently exploring how learning, search, and collaboration can improve the reasoning and problem-solving capabilities of agentic AI systems. I am broadly interested in both parametric and non-parametric approaches to advancing the capabilities of foundation models.
 
-You can find my CV [here](../_cv/ml_2026.pdf).
+My previous research spans several areas of generative AI, including:
+
+- **Reinforcement learning and LLM post-training.** Developed theoretically motivated policy optimization and credit assignment algorithms for large-scale diffusion LLMs (NeurIPS 2026).
+- **Diffusion models and inference-time optimization.** Developed principled, training-free search algorithms for Bayesian posterior inference in diffusion-based inverse problems (NeurIPS 2026).
+- **Agentic AI and autonomous discovery.** Worked on autonomous search frameworks with self-directed planning and persistent memory, as well as agentic harness design for complex multi-hop retrieval and reasoning at Qualcomm AI Research.
+- **In-context learning.** Investigated the capabilities of transformers to perform statistical estimation and inference through in-context learning.
+
+My approach to research is rooted in a strong mathematical foundation spanning probability, [high-dimensional statistics](../../_technical_content/Solutions_to_HDS_Martin_Wainwright.pdf), information theory, optimization, and reinforcement learning. I am particularly interested in translating theoretical insights into practical and scalable learning algorithms.
+
+I am advised by [Dr. Jean-Francois Chamberland](https://chmbrlnd.github.io/) and [Dr. Krishna Narayanan](http://krishnanarayanan.wikidot.com/). Before joining Texas A&M, I earned my M.Tech. in Signal Processing from the [Indian Institute of Science](https://iisc.ac.in/), Bengaluru, where I worked on probabilistic methods with [Dr. Parimal Parag](https://ece.iisc.ac.in/~parimal/).
+
+**I am currently seeking full-time research opportunities in industry starting in Summer 2027.** I am open to research across reinforcement learning, foundation models, reasoning, agentic AI, and related areas.
+
+[View my résumé](../_cv/research_resume_2027.pdf)
